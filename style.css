@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f3e8;
+    color: #382b23;
+}
+
+/* Header */
+header {
+    background-color:seagreen;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+nav {
+    background-color:#344e41;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orangered;
+}
+
+/* Sections */
+section {
+    padding: 45px 30px;
+    margin: 20px auto;
+    width: 90%;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    scroll-margin-top: 80px;
+}
+
+section h2 {
+    color: #c65d18;
+    margin-bottom: 20px;
+}
+
+section p {
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+/* Buttons */
+button {
+    background-color:#588157;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #713f25;
+}
+
+/* Input */
+input {
+    padding: 12px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+/* Food Menu */
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.food-card {
+    background-color: #fff4e5;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #f2d4b3;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.food-card h3 {
+    color: #713f25;
+    margin-bottom: 12px;
+}
+
+.food-card p {
+    font-weight: bold;
+    color: #c65d18;
+}
+
+/* Cart */
+#cartItems {
+    margin: 20px 0;
+    line-height: 2;
+}
+
+#bill {
+    background-color: #fff4e5;
+    padding: 20px;
+    border-radius: 8px;
+    line-height: 2;
+    margin: 20px 0;
+}
+
+/* Output */
+#functionOutput,
+#eventOutput,
+#triggerOutput,
+#customerOutput {
+    color: #713f25;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background-color:seagreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        width: 95%;
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+}
